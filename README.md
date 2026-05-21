@@ -72,7 +72,7 @@ This helps me think about **secure architecture, safer APIs, and real-world fail
 
 ## 🔗 Connect with Me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://adityaraj.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://adityaraj.codes)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aditya8Raj)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=LinkedIn&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/aditya7raj1/)
 [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white&style=for-the-badge)](https://x.com/nerdinbiz)
@@ -89,7 +89,7 @@ This helps me think about **secure architecture, safer APIs, and real-world fail
 
 [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Beer-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/aditya8raj)
 [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/aditya7raj1)
-[![Pay out](https://img.shields.io/badge/Pay%20Out-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://adityaraj.vercel.app/pay-me)
+[![Pay out](https://img.shields.io/badge/Pay%20Out-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://adityaraj.codes/payme)
 
 ---
 
