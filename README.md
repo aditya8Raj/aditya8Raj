@@ -6,75 +6,71 @@
 
 </div>
 
-### 👨‍💻 Full-Stack Web Developer building real-world SaaS & web applications
+### Full-Stack Software Engineer building production-ready software, SaaS products, and scalable web applications.
 
-- 🚀 Started building in tech at 15 - shipped products, worked with real clients, and co-founded a web development agency.
-- 🧩 I specialize in **full-stack web development**: designing, building, and shipping production-ready applications end-to-end.
-- 🏗️ Strong focus on **SaaS products, dashboards, APIs, and automation** - software that solves real problems and scales.
-- 🛡️ Background in **cybersecurity fundamentals**, which helps me build more secure and reliable systems (supporting skill, not my primary role).
-- 🎯 Long-term goal: build and scale meaningful software products as an independent developer.
+I'm a software engineer focused on building complete products from the ground up - from architecture and database design to APIs, frontend systems, deployment, and ongoing improvements.
 
----
-
-## 💻 Core Development Stack
-
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+* 🚀 I build and ship **full-stack applications and SaaS products** end-to-end.
+* 🏗️ Experienced with **Next.js, React, TypeScript, Node.js, PostgreSQL, Prisma, and Docker**.
+* 🧩 Interested in **backend engineering, scalable architecture, APIs, databases, cloud infrastructure, and AI-powered applications**.
+* ⚙️ I enjoy solving real-world problems by turning ideas into reliable, production-ready software.
+* 🌱 Currently deepening my knowledge of **system design, distributed systems, cloud infrastructure, and software engineering fundamentals**.
+* 🎯 Long-term goal: build and scale meaningful software products that solve real problems.
 
 ---
 
-## 🧩 What I Build
+## 💻 Core Stack
 
-- SaaS products and internal tools  
-- Web dashboards and business applications  
-- Discord & Telegram integrated systems  
-- Automation tools and API-driven workflows  
-- Clean, scalable frontends with robust backends  
-
----
-
-## 🛡️ Security Awareness (Supporting Skillset)
-
-I maintain a solid foundation in cybersecurity to support better software design:
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-004170?style=for-the-badge)
-
-This helps me think about **secure architecture, safer APIs, and real-world failure cases** while building products.
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=next.js\&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=node.js\&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge\&logo=prisma\&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
 
 ---
 
-<details>
-<summary>notes...</summary>
+## 🛠️ What I Build
 
-*"Good software isn’t just written - it’s designed, tested, broken, fixed, and improved over time."*
-</details>
-
----
-
-## 🧰 Daily Drivers
-
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-%23000000?style=for-the-badge&logo=archlinux&logoColor=white)
-![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Obsidian](https://img.shields.io/badge/Obsidian-%235A5A5A.svg?style=for-the-badge&logo=obsidian&logoColor=white)
-![ZSH](https://img.shields.io/badge/zsh-FAFAFA?style=for-the-badge&logo=gnu-bash&logoColor=black)
+* SaaS platforms and software products
+* Full-stack web applications
+* Business dashboards and internal tools
+* REST APIs and backend services
+* Authentication and role-based systems
+* Database-driven applications
+* Automation and API integrations
+* AI-powered applications and workflows
 
 ---
 
-## 🔗 Connect with Me
+## 🚀 Selected Work
+
+will update soon
+
+---
+
+## 🧠 Currently Learning
+
+* System Design & Distributed Systems
+* Database Internals & Optimization
+* Cloud Infrastructure
+* Docker & CI/CD
+* Backend Scalability
+* AI Engineering & LLM Applications
+* Data Structures & Algorithms
+
+---
+
+## 📫 Connect With Me
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://adityaraj.codes)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aditya8Raj)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=LinkedIn&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/aditya7raj1/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:aditya88raj88@gmail.com)
 [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white&style=for-the-badge)](https://x.com/nerdinbiz)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white&style=for-the-badge)](https://instagram.com/4dityar4j)
 [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white&style=for-the-badge)](https://pinterest.com/aditya7raj1)
@@ -82,7 +78,12 @@ This helps me think about **secure architecture, safer APIs, and real-world fail
 [![Telegram](https://img.shields.io/badge/Telegram-%230077B5.svg?logo=Telegram&logoColor=white&style=for-the-badge)](https://t.me/aditya8raj)
 [![Spotify](https://img.shields.io/badge/Spotify-%231DB954.svg?logo=Spotify&logoColor=white&style=for-the-badge)](https://open.spotify.com/user/scvexb3qekc6vgxmkf6o7iltc)
 
-[![Discord Community](https://img.shields.io/badge/Discord-%237289DA.svg?logo=Discord&logoColor=white&style=for-the-badge)](https://discord.gg/FPBAE5Jc4B)
+---
+
+<details> <summary>notes...</summary>
+*"Building software, learning deeply, and shipping continuously."
+</details>
+
 ---
 
 ## 🍺 Buy me a Beer
