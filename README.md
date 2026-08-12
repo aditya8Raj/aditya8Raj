@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://phone-connect.vercel.app/src/github-header.gif" alt="top-banner" />
+<img src="https://res.cloudinary.com/aditya8raj/image/upload/v1786560211/github-banner_ptzkjz.png" alt="top-banner" />
 
 # Hi, I'm Aditya Raj <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" alt="hand-wave-gif" height="30px" />
 
@@ -86,16 +86,16 @@ will update soon
 
 ---
 
-## 🍺 Buy me a Beer
+##  🔋 Buy me Claude tokens 🤖
 
-[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Beer-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/aditya8raj)
+[![Razorpay](https://img.shields.io/badge/Razorpay-072654?style=for-the-badge&logo=razorpay&logoColor=white)](https://razorpay.me/@aditya8raj)
 [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/aditya7raj1)
 [![Pay out](https://img.shields.io/badge/Pay%20Out-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://adityaraj.codes/payme)
 
 ---
 
 <p align="center">
-    <img src="https://phone-connect.vercel.app/src/Ramen.gif" />
+    <img src="https://res.cloudinary.com/aditya8raj/image/upload/v1786560926/portfolioWebsite/bva8yc2h4h0kriazv8fk.gif" />
 </p>
 
 <p align="center">
