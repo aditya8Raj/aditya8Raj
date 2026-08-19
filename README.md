@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://res.cloudinary.com/aditya8raj/image/upload/v1786560211/github-banner_ptzkjz.png" alt="top-banner" />
+<img src="https://res.cloudinary.com/aditya8raj/image/upload/v1787137945/github_qgrr92.png" alt="top-banner" />
 
 # Hi, I'm Aditya Raj <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" alt="hand-wave-gif" height="30px" />
 
