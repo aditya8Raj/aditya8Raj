@@ -36,14 +36,9 @@ I'm a software engineer focused on building complete products from the ground up
 
 ## 🛠️ What I Build
 
-* SaaS platforms and software products
-* Full-stack web applications
-* Business dashboards and internal tools
-* REST APIs and backend services
-* Authentication and role-based systems
-* Database-driven applications
-* Automation and API integrations
-* AI-powered applications and workflows
+<p align="center">
+  <img src="assets/terminal-build.svg" alt="What I build" width="700" />
+</p>
 
 ---
 
@@ -126,7 +121,7 @@ Marketing platform for a premium trading community — memberships, education, a
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=LinkedIn&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/aditya7raj1/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:aditya88raj88@gmail.com)
 [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white&style=for-the-badge)](https://x.com/nerdinbiz)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white&style=for-the-badge)](https://instagram.com/4dityar4j)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white&style=for-the-badge)](https://instagram.com/adityaraj.codes)
 [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white&style=for-the-badge)](https://pinterest.com/aditya7raj1)
 [![DEV](https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/aditya8raj/)
 [![Telegram](https://img.shields.io/badge/Telegram-%230077B5.svg?logo=Telegram&logoColor=white&style=for-the-badge)](https://t.me/aditya8raj)
