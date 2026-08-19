@@ -49,7 +49,61 @@ I'm a software engineer focused on building complete products from the ground up
 
 ## 🚀 Selected Work
 
-will update soon
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://guidu.in"><img src="https://res.cloudinary.com/aditya8raj/image/upload/v1786698058/portfolioWebsite/vsklpex17bzkom2mg0xp.png" width="100%" alt="Guidu" /></a>
+
+**Guidu**
+
+Full-stack ed-tech platform connecting students with scholarship exams, entrance tests, courses, and institutions.
+
+`Next.js` `TypeScript` `PostgreSQL` `Drizzle ORM`
+
+[![Live](https://img.shields.io/badge/Live-000000?style=flat-square&logo=vercel&logoColor=white)](https://guidu.in)
+
+</td>
+<td width="50%" valign="top">
+<a href="https://giftsbymanali.in/"><img src="https://www.giftsbymanali.in/og-image.png" width="100%" alt="GiftsByManali" /></a>
+
+**GiftsByManali**
+
+Mobile-first e-commerce platform for a handmade gifting business, with a full storefront and admin system.
+
+`Next.js` `React` `PostgreSQL` `Razorpay`
+
+[![Live](https://img.shields.io/badge/Live-000000?style=flat-square&logo=vercel&logoColor=white)](https://giftsbymanali.in/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://positionengine.vercel.app/"><img src="https://res.cloudinary.com/aditya8raj/image/upload/v1786697640/portfolioWebsite/yyriuewba5nzlhuq0zlo.png" width="100%" alt="Position Engine" /></a>
+
+**Position Engine**
+
+Trading risk-management app that calculates disciplined position sizes across stocks, options, and futures.
+
+`Next.js` `TypeScript` `React` `Tailwind CSS`
+
+[![Live](https://img.shields.io/badge/Live-000000?style=flat-square&logo=vercel&logoColor=white)](https://positionengine.vercel.app/)
+[![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/aditya8Raj/positionsizingcalc)
+
+</td>
+<td width="50%" valign="top">
+<a href="https://rocketrading.vercel.app/"><img src="https://res.cloudinary.com/aditya8raj/image/upload/v1786697699/portfolioWebsite/k1exs8s2oqpklficuxki.png" width="100%" alt="Rocket Trading" /></a>
+
+**Rocket Trading**
+
+Marketing platform for a premium trading community — memberships, education, and market insights.
+
+`Next.js` `React` `TypeScript` `Framer Motion`
+
+[![Live](https://img.shields.io/badge/Live-000000?style=flat-square&logo=vercel&logoColor=white)](https://rocketrading.vercel.app/)
+
+</td>
+</tr>
+</table>
 
 ---
 
