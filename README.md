@@ -59,15 +59,15 @@ Full-stack ed-tech platform connecting students with scholarship exams, entrance
 
 </td>
 <td width="50%" valign="top">
-<a href="https://giftsbymanali.in/"><img src="https://www.giftsbymanali.in/og-image.png" width="100%" alt="GiftsByManali" /></a>
+<a href="https://github.com/aditya8Raj/realinbox"><img src="https://media.discordapp.net/attachments/1211331226506367077/1585983273887338586/realinbox-banner.png?ex=6b2fa586&is=6b2e5406&hm=194668b02cef0f1c0875bb582a92bafabe97e78924541e573bf1e18d5096f978&format=webp&quality=lossless&width=1024&height=683" width="100%" alt="Realinbox" /></a>
 
-**GiftsByManali**
+**Realinbox**
 
-Mobile-first e-commerce platform for a handmade gifting business, with a full storefront and admin system.
+NPM Package to Stop fake signups. Blocks disposable emails, temp-mail servers, temporary Gmail inboxes, dot/+tag tricks and reused phones.
 
 `Next.js` `React` `PostgreSQL` `Razorpay`
 
-[![Live](https://img.shields.io/badge/Live-000000?style=flat-square&logo=vercel&logoColor=white)](https://giftsbymanali.in/)
+[![Live](https://img.shields.io/badge/Live-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/aditya8Raj/realinbox)
 
 </td>
 </tr>
